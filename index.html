@@ -614,7 +614,7 @@
       <a href="#" class="brand-logo">
         <div class="logo-container">
           <img 
-            src="LogoMCE.png" 
+            src="LogoMCE_5.png" 
             alt="Miguel Camacaro Ediciones" 
             onerror="this.onerror=null; this.src='LogoMCE.png';">
         </div>
@@ -708,9 +708,9 @@
         <div class="author-card">
           <div class="author-photo-frame">
             <img 
-              src="Informal 3.png" 
+              src="Informal 3_3.png" 
               alt="Eng. Miguel Camacaro Pérez"
-              onerror="this.onerror=null; this.src='Informal 3.png';">
+              onerror="this.onerror=null; this.src='Informal 3_2.png'; this.onerror=function(){this.src='Miguel _Camacaro.jpeg.png';};">
           </div>
           <div class="author-info">
             <h3>ENG. MIGUEL CAMACARO PÉREZ, M.SC.</h3>
@@ -739,7 +739,7 @@
           <div class="fabula-card" onclick="goToPdfPage(21)">
             <div>
               <div class="f-num">SEÇÃO I • PÁG. 2</div>
-              <h4>Valuation and Measurement Standards (Part 1)</h4>
+              <h4>Normas Internacionais de Avaliação (Parte 1)</h4>
               <p>Estrutura conceitual das NIA / IVS: definições fundamentais, princípios éticos, escopo de investigações, bases de valor de mercado e as três abordagens de avaliação universalmente reconhecidas.</p>
             </div>
             <div class="f-btn">Ler seção ➔</div>
@@ -749,7 +749,7 @@
           <div class="fabula-card" onclick="goToPdfPage(37)">
             <div>
               <div class="f-num">SEÇÃO II • PÁG. 18</div>
-              <h4>National Valuation Standard (Part 2 - ABNT)</h4>
+              <h4>Norma Nacional de Avaliação (Parte 2 - ABNT)</h4>
               <p>Diretrizes da ABNT NBR 14653 (Partes 1 e 2): procedimentos gerais para imóveis urbanos, atividades básicas do perito, especificação de avaliações e tabelas de enquadramentos de fundamentação e precisão.</p>
             </div>
             <div class="f-btn">Ler seção ➔</div>
@@ -759,7 +759,7 @@
           <div class="fabula-card" onclick="goToPdfPage(51)">
             <div>
               <div class="f-num">SEÇÃO III • PÁG. 32</div>
-              <h4>International Measurement Standard (IPMS 3A)</h4>
+              <h4>Norma Internacional de Medição (IPMS 3A)</h4>
               <p>Padrões IPMS (NIMI) para edifícios residenciais multifamiliares (IPMS 3A): regras de delimitação física em propriedade horizontal, medição de áreas de uso privativo, superfícies comuns e paredes compartilhadas.</p>
             </div>
             <div class="f-btn">Ler seção ➔</div>
@@ -769,7 +769,7 @@
           <div class="fabula-card" onclick="goToPdfPage(67)">
             <div>
               <div class="f-num">SEÇÃO IV • PÁG. 53</div>
-              <h4>Development of the Appraisal Report</h4>
+              <h4>Desenvolvimento do laudo de avaliação</h4>
               <p>Estrutura formal completa de um laudo técnico: comunicação com o cliente, sumário executivo, certificações profissionais, informações gerais, localização, aspectos legais, físicos e memória processual.</p>
             </div>
             <div class="f-btn">Ler seção ➔</div>
@@ -779,7 +779,7 @@
           <div class="fabula-card" onclick="goToPdfPage(198)">
             <div>
               <div class="f-num">SEÇÃO V • PÁG. 188</div>
-              <h4>Degrees of Substantiation and Precision</h4>
+              <h4>Graus de Fundamentação e Precisão</h4>
               <p>Cálculo e justificação dos graus alcançados pelo modelo de regressão linear múltipla: análise de variância, significância estatística, intervalos de confiança de 80% e classificação em Grau III.</p>
             </div>
             <div class="f-btn">Ler seção ➔</div>
@@ -789,7 +789,7 @@
           <div class="fabula-card" onclick="goToPdfPage(205)">
             <div>
               <div class="f-num">SEÇÃO VI • PÁG. 186</div>
-              <h4>Annexes</h4>
+              <h4>Anexos</h4>
               <p>Suporte documental e técnico abrangente: planta arquitetônica do apartamento tipo, banco de dados de mercado, saídas de processamento do SisDEA, títulos legais e referências bibliográficas.</p>
             </div>
             <div class="f-btn">Ler seção ➔</div>
@@ -933,7 +933,7 @@
         const rightPage = isMobile ? leftPage : Math.min(leftPage + 1, pdfDoc.numPages);
 
         const displayLeft = leftPage > 19 ? `Pág. livro ${leftPage - 19}` : `Preliminar ${leftPage}`;
-        const displayRight = rightPage > 19 ? `Pág. livro ${rightPage - 19}` : `Preliminar ${rightPage}`;
+        const displayRight = rightPage > 19 ? `Pág. libro ${rightPage - 19}` : `Preliminar ${rightPage}`;
 
         document.getElementById('page-num-indicator').innerText = isMobile 
           ? `${displayLeft} (PDF: ${leftPage} / ${pdfDoc.numPages})` 
